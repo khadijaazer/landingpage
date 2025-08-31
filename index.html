@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>رحلة منظمة إلى الصين - Day To Day Voyage</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="font-sans">
+    <!-- Hero Section -->
+    <section class="hero-section relative min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 via-white to-blue-50">
+        <!-- Background decorative elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-20 left-10 text-blue-200 opacity-20">
+                <i data-lucide="plane" class="w-16 h-16 rotate-12"></i>
+            </div>
+            <div class="absolute top-40 right-20 text-blue-200 opacity-20">
+                <i data-lucide="map-pin" class="w-12 h-12"></i>
+            </div>
+            <div class="absolute bottom-40 left-20 text-blue-200 opacity-20">
+                <i data-lucide="star" class="w-10 h-10"></i>
+            </div>
+            <div class="absolute bottom-20 right-10 text-blue-200 opacity-20">
+                <i data-lucide="plane" class="w-11 h-11 -rotate-12"></i>
+            </div>
+        </div>
+
+        <div class="relative z-10 text-center max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Logo -->
+<div class="mb-8">
+  <div class="relative w-32 h-32 mx-auto">
+    <!-- Orange circle background -->
+    <div class="w-32 h-32 bg-gradient-to-br from-orange-400 to-orange-500 rounded-full shadow-lg"></div>
+    
+    <!-- Logo image instead of icon -->
+    <div class="absolute inset-0 flex items-center justify-center">
+      <img src="assets/logo.jpg" alt="Logo" class="w-26 h-26 object-contain rounded-full shadow-md" />
+    </div>
+
+    <!-- Company text overlay -->
+    <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-2">
+      <div class="bg-white px-4 py-1 rounded-full shadow-md">
+        <div class="text-xs font-bold text-blue-800 text-center leading-tight">
+          <!--<div>Day To Day</div>
+          <div class="text-orange-600">Voyage</div>-->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+            <!-- Main heading -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-to-r from-orange-500 via-red-600 to-red-800 bg-clip-text text-transparent">
+                رحلة منظمة إلى الصين
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed">
+اكتشفوا إمبراطورية الوسط في رحلة استثنائية لمدة 15 يومًا                 </p>
+
+            <!-- Trip highlights -->
+            <div class="flex flex-wrap justify-center items-center gap-8 mb-12 text-sm text-gray-600">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                    <span>15 يوم / 14 ليلة</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-red-500"></i>
+                    <span>Pékin • Xi'an • Shanghai</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="plane" class="w-5 h-5 text-green-500"></i>
+                    <span>مجموعة لا تتجاوز ٢٠ شخصًا</span>
+                </div>
+            </div>
+
+            <!-- Price banner -->
+            <div class="bg-gradient-to-r from-red-600 to-orange-500 text-white px-8 py-4 rounded-full inline-block mb-8 shadow-lg">
+                <span class="text-lg font-bold">ابتداءً من ٢٤٩٠€ للشخص الواحد</span>
+            </div>
+
+            <!-- CTA buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="scrollToSection('contact-form')" class="btn-primary">
+                            احجز مكانك
+
+                </button>
+                <button onclick="scrollToSection('videos')" class="btn-secondary">
+                           مشاهدة البرنامج
+                </button>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-blue-400 rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-blue-400 rounded-full mt-2 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section id="videos" class="py-20 bg-gradient-to-b from-white to-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section header -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-red-600 via-orange-500 to-red-700 bg-clip-text text-transparent">
+                   برنامج الرحلة
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Découvrez les sites emblématiques que vous visiterez lors de cette aventure exceptionnelle en Chine
+                </p>
+            </div>
+
+            <!-- Video grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20">
+                <!-- Video 1 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                        <!-- Video instead of image -->
+                        <video 
+                        src="video1.MOV" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <!-- Play button overlay -->
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Video placeholder indicator -->
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 1
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            قيمة الإستثمار
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            استثمر في رحلتك نحو الصين واكتشف فرصًا تجارية واستثمارية حقيقية
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                        <!-- Video instead of image -->
+                        <video 
+                        src="video2.mp4" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 2
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            جدول الأنشطة
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Découvrez la métropole futuriste avec ses gratte-ciels impressionnants et son mélange unique de tradition et modernité
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                             <!-- Video instead of image -->
+                        <video 
+                        src="video3.mp4" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 3
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            ملف طلب التأشيرة
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Visitez l'incroyable site archéologique de Xi'an et ses milliers de soldats de terre cuite vieux de 2000 ans
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                  <!-- Video instead of image -->
+                        <video 
+                        src="video4.mp4" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 4
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            بيانات التذكرة
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Plongez dans l'histoire impériale de la Chine au cœur de Pékin dans ce palais somptueux aux 9 999 pièces
+                        </p>
+                    </div>
+                </div>
+            
+                        
+                               <!-- Video 5 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                        <!-- Video instead of image -->
+                        <video 
+                        src="video5.mp4" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <!-- Play button overlay -->
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Video placeholder indicator -->
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 5
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            شرح الدورة التكوينية
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Découvrez l’art des jardins classiques chinois, un véritable havre de paix et de beauté architecturale.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="video-card group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border-0 bg-white rounded-lg">
+                    <div class="relative overflow-hidden">
+                        <!-- Video instead of image -->
+                        <video 
+                        src="video6.mp4" 
+                        controls 
+                        class="w-full h-64 object-cover">
+                        </video>
+                        
+                        <!-- Play button overlay -->
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="bg-white bg-opacity-90 rounded-full p-4 shadow-lg transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <i data-lucide="play" class="w-8 h-8 text-red-600 ml-1"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Video placeholder indicator -->
+                        <div class="absolute top-4 left-4 bg-gradient-to-r from-red-600 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Vidéo 6
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">
+                            برنامج الرحلة
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Vivez une expérience unique en naviguant au cœur des paysages majestueux du plus grand fleuve de Chine.
+                        </p>
+                    </div>
+                </div>
+            </div>
+<!-- Registration Process Section -->
+<section class="py-20 bg-gradient-to-b from-blue-50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-red-600 via-orange-500 to-red-700 bg-clip-text text-transparent">
+                طريقة التسجيل
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                التسجيل يتم على مرحلتين لضمان حصولكم على أفضل خدمة
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+            <!-- المرحلة الأولى -->
+            <div class="bg-white rounded-lg shadow-xl p-8 border border-red-100 relative">
+                <div class="absolute -top-6 right-8 bg-gradient-to-r from-red-600 to-orange-500 text-white px-6 py-3 rounded-full shadow-lg">
+                    <span class="font-bold text-lg">المرحلة الأولى</span>
+                </div>
+                
+                <div class="mt-6 space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="user-plus" class="w-5 h-5 text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">تسجيل البيانات</h3>
+                            <p class="text-gray-600">تسجيل بياناتك أسفل هذه الصفحة</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="phone-call" class="w-5 h-5 text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">التواصل معكم</h3>
+                            <p class="text-gray-600">سيتصل بك فريق الوكالة لتوضيح أي استفسار لديكم</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="credit-card" class="w-5 h-5 text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">حجز المقعد</h3>
+                            <p class="text-gray-600">في حال موافقتكم سيحتاج فريق الوكالة صورة من جواز السفر ودفع مبلغ حجز المقعد وقدره <strong class="text-red-600">150,000 دج</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- المرحلة الثانية -->
+            <div class="bg-white rounded-lg shadow-xl p-8 border border-orange-100 relative">
+                <div class="absolute -top-6 right-8 bg-gradient-to-r from-orange-500 to-red-600 text-white px-6 py-3 rounded-full shadow-lg">
+                    <span class="font-bold text-lg">المرحلة الثانية</span>
+                </div>
+                
+                <div class="mt-6 space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-orange-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="file-text" class="w-5 h-5 text-orange-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">ملف التأشيرة</h3>
+                            <p class="text-gray-600">تجهز ملف طلب التأشيرة وترسله للوكالة</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-orange-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="building" class="w-5 h-5 text-orange-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">طلب التأشيرة</h3>
+                            <p class="text-gray-600">سيقوم فريق الوكالة بطلب تأشيرة لك من السفارة الصينية</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-orange-100 p-3 rounded-full flex-shrink-0 mt-1">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-orange-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">الموافقة</h3>
+                            <p class="text-gray-600">عند صدور الموافقة من السفارة الصينية ستتقدم إلى مكتب السفارة وعند صدور التأشيرة تكمل باقي المبلغ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="bg-gray-50 rounded-lg p-8">
+            <h3 class="text-2xl font-bold text-center text-gray-900 mb-8">الجدول الزمني للبرنامج</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i data-lucide="calendar" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">نهاية شهر سبتمبر</h4>
+                    <p class="text-gray-600">الدورة التكوينية</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i data-lucide="plane-takeoff" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">11 أكتوبر</h4>
+                    <p class="text-gray-600">اللقاء في مطار هواري بومدين</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-red-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i data-lucide="map" class="w-8 h-8 text-red-600"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">15 يوم</h4>
+                    <p class="text-gray-600">رحلة استثنائية في الصين</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <br/>
+
+                    <!-- Inclusions -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                            <h4 class="text-lg font-semibold mb-3 text-red-600">✈️ النقل</h4>
+                            <p class="text-gray-600">
+اااااااااااااااااااااااااااااااااااااااااا
+اااااااااااااااااااااااا                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                            <h4 class="text-lg font-semibold mb-3 text-red-600">🏨 الإقامة</h4>
+                            <p class="text-gray-600">إقامة راقية في فنادق 4 نجوم وسط المدن الرئيسية، مجهزة لراحة رجال الأعمال
+            مع وجبات إفطار يومية وغرف مهيأة للاجتماعات الجانبية بين المشاركين والشركاء                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                            <h4 class="text-lg font-semibold mb-3 text-red-600">🗣️ مرشدون خبراء</h4>
+                            <p class="text-gray-600">فريق من المرشدين الجزائريين والصينيين المتخصصين في الجولات التجارية والاقتصادية، 
+            يضمنون الترجمة، تسهيل التواصل، ومرافقة مهنية في زيارات المعارض والأسواق، 
+            إضافة إلى الجولات السياحية الثقافية.                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-20 bg-gradient-to-b from-blue-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-red-600 via-orange-500 to-red-700 bg-clip-text text-transparent">
+                    Réservez Votre Place
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Inscrivez-vous dès maintenant pour ce voyage exceptionnel en Chine. Places limitées à 20 participants !
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Contact Information -->
+     <div class="space-y-8">
+            <div>
+                <h3 class="text-2xl font-bold mb-6 text-gray-900">
+                    معلومات الرحلة
+                </h3>
+                <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                    انضموا إلى مجموعتنا لهذه المغامرة الاستثنائية في الصين.
+                    <br><br>
+                    <strong class="text-gray-800">تاريخ الانطلاق:</strong> 11 أكتوبر 2025
+                    <br>
+                    <strong class="text-gray-800">المدة:</strong> 15 يومًا من الاكتشافات الرائعة
+                    <br>
+                    <strong class="text-gray-800">حجم المجموعة:</strong> محدود بـ 20 شخصًا لضمان تجربة شخصية مميزة
+                    <br>
+                    <strong class="text-gray-800">الدورة التكوينية:</strong> نهاية شهر سبتمبر 2025
+                </p>
+            </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-red-100">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-lucide="phone" class="w-5 h-5 text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">رقم الهاتف</h4>
+                               <p class="text-gray-600">
+<p class="text-gray-600">0555&nbsp;53&nbsp;91&nbsp;73</p>
+
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-red-100">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-lucide="mail" class="w-5 h-5 text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">البريد</h4>
+                                <p class="text-gray-600">voyage.chine@daytodayvoyage.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-red-100">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">نقطة الانطلاق</h4>
+                                <p class="text-gray-600">مطار هواري بومدين - الجزائر</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-red-100">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-lucide="clock" class="w-5 h-5 text-red-600"></i>
+                            </div>
+                            
+                        <div>
+                        <h4 class="font-semibold text-gray-900">مبلغ حجز المقعد</h4>
+                        <p class="text-gray-600">150,000 دج</p>
+                    </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm border border-red-100">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-lucide="clock" class="w-5 h-5 text-red-600"></i>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold text-gray-900">المدة</h4>
+                                <p class="text-gray-600">15 يوم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-red-600 via-orange-500 to-red-700 bg-clip-text text-transparent">
+                        تسجيل البيانات - المرحلة الأولى
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                        املأ هذا النموذج للتسجيل في الرحلة - سيتصل بك الفريق خلال 24 ساعة
+                    </p>
+ 
+                    <form id="contact-form-element" class="space-y-6">
+                        <div class="form-group">
+                            <label class="block text-gray-900 font-medium mb-2">
+                                الاسم الكامل *
+                            </label>
+                            <div class="relative">
+                                <i data-lucide="user" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5"></i>
+                                <input 
+                                    type="text" 
+                                    name="name" 
+                                    required
+                                    placeholder="أحمد محمد"
+                                    class="w-full pr-11 pl-4 py-3 text-base border-2 border-gray-200 rounded-md focus:border-red-400 focus:outline-none transition-colors text-right"
+                                    dir="rtl"
+                                >
+                            </div>
+                            <div class="error-message text-red-600 text-sm mt-1 hidden"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="block text-gray-900 font-medium mb-2">
+                                رقم الهاتف *
+                            </label>
+                            <div class="relative">
+                                <i data-lucide="phone" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5"></i>
+                                <input 
+                                    type="tel" 
+                                    name="phone" 
+                                    required
+                                    placeholder="0661234567"
+                                    class="w-full pr-11 pl-4 py-3 text-base border-2 border-gray-200 rounded-md focus:border-red-400 focus:outline-none transition-colors text-right"
+                                    dir="ltr"
+                                >
+                            </div>
+                            <div class="error-message text-red-600 text-sm mt-1 hidden"></div>
+                        </div>
+
+        
+
+                        <div class="form-group">
+                            <label class="block text-gray-900 font-medium mb-2">
+                                أسئلة أو طلبات خاصة (اختياري)
+                            </label>
+                            <textarea 
+                                name="message"
+                                rows="4"
+                                placeholder=" أسئلة حول البرنامج..."
+                                class="w-full px-4 py-3 text-base border-2 border-gray-200 rounded-md focus:border-red-400 focus:outline-none transition-colors resize-none text-right"
+                                dir="rtl"
+                            ></textarea>
+                        </div>
+
+                        <button 
+                            type="submit" 
+                            id="submit-btn"
+                            class="w-full py-3 text-lg font-medium bg-gradient-to-r from-red-600 to-orange-500 hover:from-red-700 hover:to-orange-600 text-white rounded-md shadow-lg hover:shadow-xl transition-all duration-300 disabled:opacity-50"
+                        >
+                            <span class="flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                                <span>تسجيل البيانات</span>
+                            </span>
+                        </button>
+                    </form>
+                                   </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Logo and description -->
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <!-- Replace icon with logo -->
+                    <img src="assets/logo.jpg" alt="Logo" class="w-12 h-12 rounded-full object-cover">
+                    
+                    <h3 class="text-2xl font-bold">Day To Day Voyage</h3>
+                </div>
+                <p class="text-gray-300 max-w-md leading-relaxed">
+                    Découvrez l'Empire du Milieu lors d'un voyage organisé exceptionnel de 15 jours. 
+                    Départ confirmé le 15 mars 2025 - Places limitées à 20 personnes.
+                </p>
+                <div class="flex flex-wrap gap-4 text-sm text-gray-400">
+                    <span class="bg-red-900 px-3 py-1 rounded-full">15 jours tout inclus</span>
+                    <span class="bg-green-900 px-3 py-1 rounded-full">Guide francophone</span>
+                </div>
+            </div>
+
+
+                <!-- Contact info -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold text-red-400">Contact</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-red-400 flex-shrink-0"></i>
+                            <span>+213 555 53 91 73</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-red-400 flex-shrink-0"></i>
+                            <span>voyage.chine@daytodayvoyage.com</span>
+                        </div>
+                            <div class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-red-400 flex-shrink-0 mt-1"></i>
+                            <span>Adresse : PFV4+H7W, Bir El Djir, Oran – Algérie</span>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold text-red-400">Ce qui est inclus</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-red-400 transition-colors">Vols internationaux</a></li>
+                        <li><a href="#" class="hover:text-red-400 transition-colors">Hôtels 4* - 14 nuits</a></li>
+                        <li><a href="#" class="hover:text-red-400 transition-colors">Guide francophone</a></li>
+                        <li><a href="#" class="hover:text-red-400 transition-colors">Toutes les visites</a></li>
+                        <li><a href="#" class="hover:text-red-400 transition-colors">Transport local</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom section 
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="text-gray-400 text-sm">
+                        © <span id="current-year"></span> Day To Day Voyage - Voyage Organisé en Chine. Tous droits réservés.
+                    </div>
+                    <div class="flex gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-red-400 transition-colors">Conditions du voyage</a>
+                        <a href="#" class="hover:text-red-400 transition-colors">Assurance voyage</a>
+                        <a href="#" class="hover:text-red-400 transition-colors">Formalités Chine</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>-->
+
+    <!-- Toast notification -->
+    <div id="toast" class="fixed top-4 right-4 transform translate-x-full transition-transform duration-300 z-50">
+        <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-lg p-4 min-w-80">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+                </div>
+                <div class="ml-3">
+                    <p class="text-sm text-gray-900" id="toast-message">Message</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

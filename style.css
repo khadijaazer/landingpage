@@ -1,0 +1,131 @@
+/* Custom CSS pour des effets spéciaux */
+
+/* Buttons styles */
+.btn-primary {
+    @apply text-lg px-8 py-6 bg-gradient-to-r from-red-600 to-orange-500 hover:from-red-700 hover:to-orange-600 text-white font-medium rounded-md shadow-lg hover:shadow-xl transition-all duration-300 border-none cursor-pointer;
+}
+
+.btn-secondary {
+    @apply text-lg px-8 py-6 border-2 border-gray-300 bg-transparent hover:bg-gray-50 text-gray-700 font-medium rounded-md transition-all duration-300 cursor-pointer;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Form validation states */
+.form-group input.error,
+.form-group textarea.error {
+    @apply border-red-500;
+}
+
+.error-message.show {
+    @apply block;
+}
+
+/* Loading state for form */
+.loading {
+    @apply opacity-50 pointer-events-none;
+}
+
+/* Toast animations */
+.toast-show {
+    transform: translateX(0) !important;
+}
+
+.toast-success {
+    @apply border-green-500;
+}
+
+.toast-error {
+    @apply border-red-500;
+}
+
+.toast-success .toast-icon {
+    @apply text-green-500;
+}
+
+.toast-error .toast-icon {
+    @apply text-red-500;
+}
+
+/* Video card hover effects */
+.video-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Background gradient for hero */
+.hero-section {
+    background: linear-gradient(135deg, #eff6ff 0%, #ffffff 50%, #eff6ff 100%);
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .btn-primary, .btn-secondary {
+        @apply text-base px-6 py-4;
+    }
+}
+
+/* Animation keyframes */
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% {
+        transform: translate3d(0,0,0);
+    }
+    40%, 43% {
+        transform: translate3d(0,-30px,0);
+    }
+    70% {
+        transform: translate3d(0,-15px,0);
+    }
+    90% {
+        transform: translate3d(0,-4px,0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+/* RTL Support */
+[dir="rtl"] .absolute.right-3 {
+    right: auto;
+    left: 0.75rem;
+}
+
+[dir="rtl"] input {
+    padding-right: 2.75rem;
+    padding-left: 1rem;
+}
+
+/* Form improvements for Arabic */
+.text-right {
+    text-align: right;
+}
+
+/* Timeline responsive */
+@media (max-width: 768px) {
+    .grid-cols-3 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
+
+/* Registration process cards */
+.relative .absolute.-top-6 {
+    top: -1.5rem;
+}
+
+/* Video grid for 6 videos */
+.grid.grid-cols-1.lg\\:grid-cols-2 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@media (min-width: 1024px) {
+    .grid.grid-cols-1.lg\\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
